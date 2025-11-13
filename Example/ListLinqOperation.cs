@@ -21,11 +21,20 @@ public class ListLinqOperation
 
 		// LINQ Method Syntax
 		var result = stringList.Where(s => s.Contains("Tutorials"));
+		stringList.Select(s => new {str = s, len = s.Length}).ToList().ForEach(s => Console.WriteLine("{0} {1}", s.str, s.len));
 
 		foreach (var str in result)
 		{
 			Console.WriteLine(str);
 		}
+		//##########################################################################endregion
+		//##########################################################################region
+		string firstName = "James";
+		string lastName = "Bond";
+		string code = "007";
+ 
+		string fullName = $"Mr. {firstName} {lastName}, Code: {code}";
+		Console.WriteLine("fullname: {0}", fullName);
 		//##########################################################################endregion
 
 		//##########################################################################region
