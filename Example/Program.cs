@@ -6,4 +6,7 @@
 //DictionaryOperation.Main();
 //HashtableOperation.Main();
 //ExtensionMethodExample.Main();
-FileInfoOperation.Main();
+//FileInfoOperation.Main();
+//await TaskAwaitExample.Main();
+TaskExample.Main();
+//ThreadExample.Main();
