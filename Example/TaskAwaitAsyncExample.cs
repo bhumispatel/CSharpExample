@@ -23,13 +23,13 @@ public class TaskAwaitAsyncExample
     {
         Console.WriteLine("Starting Main method.");
 
-        Task<int> task = LongRunningOperationAsync();
+        int task = await LongRunningOperationAsync();
 
         Console.WriteLine("Doing other work in Main method...");
 
-        int result = await task;
+        //int result = await task;
 
-        Console.WriteLine($"Result from LongRunningOperationAsync: {result}");
+        Console.WriteLine($"Result from LongRunningOperationAsync: {task}");
         Console.WriteLine("Main method complete.");
     }
 

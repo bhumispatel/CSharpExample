@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using System.Threading.Tasks;
 
-class Program
+class ThreadExampleAdv
 {
     // Shared primitives
     static Mutex mutex = new Mutex();

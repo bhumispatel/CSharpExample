@@ -7,6 +7,6 @@
 //HashtableOperation.Main();
 //ExtensionMethodExample.Main();
 //FileInfoOperation.Main();
-//await TaskAwaitExample.Main();
-TaskExample.Main();
+await TaskAwaitAsyncExample.Main();
+//TaskExample.Main();
 //ThreadExample.Main();
